@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" >
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/media.css">
+</head>
+<body>
+
+<!-- start navbar here  -->
+<header class="header">
+<nav class="navbar navbar-expand-lg ">
+<div class="container-fluid ">
+<a class="navbar-brand logo " href="#">
+<img src="img/logo1.png" width="250" height="161"
+alt="">
+</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navbarSupportedContent">
+<ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+<li class="nav-item">
+<a class="nav-link active" aria-current="page" href="#">Home</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="#category">Category</a>
+</li>
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" href="#product" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+Products
+</a>
+<ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+<li><a class="dropdown-item" href="#">Luxury Sofa</a></li>
+<li><a class="dropdown-item" href="#">Wooden Bed</a></li>
+<li><hr class="dropdown-divider"></li>
+<li><a class="dropdown-item" href="#">Modern Chair</a></li>
+</ul>
+</li>
+<li class="nav-item">
+<a class="nav-link " href="#why-choose" tabindex="-1" aria-disabled="true">Why Choose</a>
+</li>
+</ul>
+
+<!-- serchbar card  -->
+<div class="d-none d-md-flex">
+<div class="search-box">
+<input type="text" placeholder="Search products">
+<i class="bi bi-search"></i>
+</div>
+<div class="shopcard">
+<i class="bi bi-cart"></i>
+</div></div></div></div></nav></header>
+
+
+<!-- banner  section  -->
+<section class=" absolute">
+<div id="banner1" class="carousel slide" data-bs-ride="carousel">
+<div class="carousel-indicators">
+<button type="button" data-bs-target="#banner1" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+<button type="button" data-bs-target="#banner1" data-bs-slide-to="1" aria-label="Slide 2"></button>
+<button type="button" data-bs-target="#banner1" data-bs-slide-to="2" aria-label="Slide 3"></button></div>
+<div class="carousel-inner">
+<div class="carousel-item active">
+<img src="img/banner11.png" class="d-block w-100"  alt="banner">
+</div>
+<div class="carousel-item">
+<img src="img/banner22.png" class="d-block w-100"  alt="banner">
+</div></div>
+
+<button class="carousel-control-prev" type="button" data-bs-target="#banner1" data-bs-slide="prev">
+<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+<span class="visually-hidden">Previous</span>
+</button>
+<button class="carousel-control-next" type="button" data-bs-target="#banner1" data-bs-slide="next">
+<span class="carousel-control-next-icon" aria-hidden="true"></span>
+<span class="visually-hidden">Next</span>
+</button></div></section>
+
+
+<section class="py-5" id="category">
+<div class="container">
+<h2 class="text-center fw-bold mb-5">Shop By Category</h2>
+<div class="row g-4">
+
+<!-- Living Room -->
+<div class="col-md-4">
+<div class="card border-0 shadow-sm category-card">
+<img src="img/living room.png" class="card-img-top" alt="Living Room">
+<div class="category-overlay">
+<p>Comfortable sofas and modern furniture to make your living room stylish and welcoming.</p></div>
+<div class="card-body text-center">
+<h5 class="card-title">Living Room Furniture</h5>
+</div></div></div>
+
+<!-- Bedroom -->
+<div class="col-md-4">
+<div class="card border-0 shadow-sm category-card">
+<img src="img/bedroom.png" class="card-img-top" alt="Bedroom">
+<div class="category-overlay">
+<p>Elegant beds and cozy furniture designed for a relaxing and peaceful bedroom.</p>
+</div>
+<div class="card-body text-center">
+<h5 class="card-title">Bedroom Furniture</h5>
+</div></div></div>
+
+<!-- Dining -->
+<div class="col-md-4">
+<div class="card border-0 shadow-sm category-card">
+<img src="img/dining.png" class="card-img-top" alt="Dining">
+<div class="category-overlay">
+<p>Stylish dining tables and chairs perfect for family meals and gatherings.</p>
+</div>
+<div class="card-body text-center">
+<h5 class="card-title">Dining Furniture</h5>
+</div></div></div>
+
+<!-- Office -->
+<div class="col-md-4">
+<div class="card border-0 shadow-sm category-card">
+<img src="img/offfice.png" class="card-img-top" alt="Office">
+<div class="category-overlay">
+<p>Ergonomic office desks and chairs designed for comfort and productivity.</p>
+</div>    
+<div class="card-body text-center">
+<h5 class="card-title">Office Furniture</h5>
+</div></div></div>
+
+<!-- Outdoor -->
+<div class="col-md-4">
+<div class="card border-0 shadow-sm category-card">
+<img src="img/outdoor.png" class="card-img-top" alt="Outdoor">
+<div class="category-overlay">
+<p>Durable and stylish outdoor furniture perfect for gardens and balconies.</p>
+</div>
+<div class="card-body text-center">
+<h5 class="card-title">Outdoor Furniture</h5>
+</div></div></div>
+
+<!-- Storage -->
+<div class="col-md-4">
+<div class="card border-0 shadow-sm category-card">
+<img src="img/storage.png" class="card-img-top" alt="Storage">
+<div class="category-overlay">
+<p>Smart storage furniture like cabinets and shelves to keep your home organized.</p>
+</div>
+<div class="card-body text-center">
+<h5 class="card-title">Storage Furniture</h5>
+</div></div></div></div></div></section>
+
+<!-- product section  -->
+<section class="featured-products py-5" id="product">
+<div class="container">
+<h2 class="text-center fw-bold mb-5">Featured Products</h2>
+<div class="row g-4">
+
+<!-- Product 1 -->
+<div class="col-md-3 animate-card delay1">
+<div class="product-card">
+<img src="img/sofa.png" class="img-fluid" alt="">
+<div class="product-info">
+<h5>Luxury Sofa</h5>
+<p class="price">$499</p>
+<button class="btn product-btn" data-bs-toggle="modal" data-bs-target="#enquiryModal">Buy Now</button></div></div></div>
+
+<!-- Product 2 -->
+<div class="col-md-3 animate-card delay2">
+<div class="product-card">
+<img src="img/bed.png" class="img-fluid" alt="">
+<div class="product-info">
+<h5>Wooden Bed</h5>
+<p class="price">$699</p>
+<button class="btn product-btn" data-bs-toggle="modal" data-bs-target="#enquiryModal" >Buy Now</button></div></div></div>
+
+<!-- Product 3 -->
+<div class="col-md-3 animate-card delay3">
+<div class="product-card">
+<img src="img/chair.png" class="img-fluid" alt="">
+<div class="product-info">
+<h5>Modern Chair</h5>
+<p class="price">$199</p>
+<button class="btn product-btn" data-bs-toggle="modal" data-bs-target="#enquiryModal">Buy Now</button></div></div></div>
+
+<!-- Product 4 -->
+<div class="col-md-3 animate-card delay4">
+<div class="product-card">
+<img src="img/table.png" class="img-fluid" alt="">
+<div class="product-info">
+<h5>Dining Table</h5>
+<p class="price">$399</p>
+<button class="btn product-btn" data-bs-toggle="modal" data-bs-target="#enquiryModal">Buy Now</button></div></div></div></div></div></section>
+
+<!-- enquiry  form  -->
+<div class="modal fade" id="enquiryModal">
+<div class="modal-dialog modal-dialog-centered">
+<div class="modal-content enquiry-modal">
+<div class="modal-header">
+<h5 class="modal-title">Furniture Enquiry</h5>
+<button class="btn-close" data-bs-dismiss="modal">
+</button></div>
+<div class="modal-body">
+
+<form>
+<div class="mb-3">
+<label class="form-label">Your Name</label>
+<input type="text" class="form-control" placeholder="Enter your name">
+</div>
+
+<div class="mb-3">
+<label class="form-label">Email Address</label>
+<input type="email" class="form-control" placeholder="Enter your email">
+</div>
+
+<div class="mb-3">
+<label class="form-label">Phone Number</label>
+<input type="text" class="form-control" placeholder="Enter phone number">
+</div>
+
+<div class="mb-3">
+<label class="form-label">Message</label>
+<textarea class="form-control" rows="3" placeholder="Write your enquiry"></textarea>
+</div>
+
+<div class="d-flex gap-3">
+<button type="submit" class="btn submit-btn w-50">Submit</button>
+<button type="reset" class="btn reset-btn w-50">Clear</button>
+</div></form></div></div></div></div>
+
+<!-- why choose  -->
+<section class="why-section py-5" id="why-choose">
+<div class="container">
+<h2 class="text-center section-title mb-5">Why Choose Our Furniture</h2>
+<div class="row g-4 text-center">
+<div class="col-md-3">
+<div class="why-card">
+<div class="icon">🪑</div>
+<h5>Premium Quality</h5>
+<p>High-quality furniture made with durable materials.</p>
+</div></div>
+
+<div class="col-md-3">
+<div class="why-card">
+<div class="icon">🎨</div>
+<h5>Modern Design</h5>
+<p>Stylish and modern furniture for every home.</p>
+</div></div>
+
+<div class="col-md-3">
+<div class="why-card">
+<div class="icon">💰</div>
+<h5>Affordable Price</h5>
+<p>Best furniture at budget friendly prices.</p>
+</div></div>
+
+<div class="col-md-3">
+<div class="why-card">
+<div class="icon">🚚</div>
+<h5>Fast Delivery</h5>
+<p>Quick and safe delivery to your doorstep.</p>
+</div></div></div></div></section>
+
+<!-- google review  -->
+<section class="testimonial-section py-5">
+<div class="container">
+<h2 class="text-center mb-5 testimonial-title">What Our Customers Say</h2>
+<div class="row g-4">
+
+<!-- Testimonial 1 -->
+<div class="col-md-4">
+<div class="testimonial-card text-center">
+<img src="img/user1.webp" class="testimonial-img">
+<h5>Rahul Sharma</h5>
+<div class="stars">★★★★★</div>
+<p>"Very comfortable sofa and amazing quality. Highly recommended!"</p>
+</div></div>
+
+<!-- Testimonial 2 -->
+<div class="col-md-4">
+<div class="testimonial-card text-center">
+<img src="img/user2.webp" class="testimonial-img">
+<h5>Priya Verma</h5>
+<div class="stars">★★★★★</div>
+<p>"Beautiful furniture design and fast delivery. Loved the experience."</p>
+</div></div>
+
+<!-- Testimonial 3 -->
+<div class="col-md-4">
+<div class="testimonial-card text-center">
+<img src="img/user1.webp" class="testimonial-img">
+<h5>Amit Patel</h5>
+<div class="stars">★★★★★</div>
+<p>"Great quality and affordable price. My living room looks amazing."</p>
+</div></div></div></div></section>
+
+<!-- footer  -->
+<footer class="footer-section pt-5 pb-4">
+<div class="container">
+<div class="row">
+
+<!-- About -->
+<div class="col-md-4">
+<img src="img/logo1.png" class="footer-logo-img" alt="Furniture Logo">
+
+<p>We provide modern and stylish furniture for every home. 
+Quality, comfort and design are our top priorities.</p>
+</div>
+
+<!-- Quick Links -->
+<div class="col-md-4">
+<h5 class="footer-title">Quick Links</h5>
+<ul class="footer-links">
+
+<li><i class="fa-solid fa-house"></i> <a href="#"> Home</a></li>
+<li><i class="fa-solid fa-couch"></i> <a href="#"> Products</a></li>
+<li><i class="fa-solid fa-layer-group"></i> <a href="#"> Categories</a></li>
+<li><i class="fa-solid fa-envelope"></i> <a href="#"> Contact</a></li>
+</ul></div>
+
+<!-- Contact -->
+<div class="col-md-4">
+<h5 class="footer-title">Contact Us</h5>
+<p><i class="fa-solid fa-envelope"></i> info@furniture.com</p>
+<p><i class="fa-solid fa-phone"></i> +91 9876543210</p>
+<p><i class="fa-solid fa-location-dot"></i> Ahmedabad, India</p>
+<div class="social-icons mt-3">
+<a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+<a href="#"><i class="fa-brands fa-instagram"></i></a>
+<a href="#"><i class="fa-brands fa-twitter"></i></a>
+<a href="#"><i class="fa-brands fa-youtube"></i></a>
+</div></div></div>
+<hr>
+
+<p class="text-center copyright">
+© 2026 Furniture Store | All Rights Reserved
+</p></div></footer>
+
+<script src="img/https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" ></script>
+
+</body>
+</html>

@@ -1,0 +1,376 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+.header{
+  background-color: #8B5E3C;
+  color: #ffffff;
+}
+
+
+.navbar .nav-link{
+color:#fff;
+font-weight:500;
+}
+.navbar .nav-link:hover{
+color:#FFD700;
+border-bottom:2px solid #FFD700;
+}
+
+.navbar{
+}
+
+.navbar .nav-link.active{
+color:white;
+}
+.navbar .nav-link.active:hover{
+  color:#FFD700;
+
+}
+.navbar .nav-link{
+margin:0 10px;
+}
+
+
+.logo img{
+height:75px;
+width: 100%;
+background-color: #fff;
+display: block;
+border-radius:5px;
+}
+.search-box{
+  position:relative;
+width:200px;
+}
+.search-box input{
+width:100%;
+padding:8px 35px 8px 10px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+.search-box i{
+position:absolute;
+right:10px;
+top:50%;
+transform:translateY(-50%);
+color:#666;
+cursor:pointer;
+}
+.search-box input:focus{
+outline:none;
+border-color:#8B5E3C;
+box-shadow:0 0 5px rgba(139,94,60,0.3);
+}
+
+.bi-cart{
+font-size:22px;
+color:#fff;
+margin-left:15px;
+cursor:pointer;
+display:inline-block;
+transition:transform 0.3s ease;
+}
+
+
+.bi-cart:hover{
+transform:scale(1.2);
+color:#FFD700;
+}
+
+
+.card img{
+height:250px;
+object-fit:cover;
+}
+
+.card:hover{
+transform:translateY(-8px);
+transition:0.3s;
+}
+
+.featured-products{
+background:#f8f9fa;
+}
+
+.product-card{
+background:#fff;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 8px 25px rgba(0,0,0,0.08);
+transition:0.4s;
+}
+
+.product-card img{
+height:230px;
+width:100%;
+object-fit:cover;
+}
+
+.product-info{
+padding:20px;
+text-align:center;
+}
+
+.product-info h5{
+font-weight:600;
+margin-bottom:8px;
+}
+
+.price{
+color:#ff6b6b;
+font-weight:bold;
+margin-bottom:15px;
+}
+
+.product-btn{
+background:#111;
+color:white;
+padding:8px 20px;
+border-radius:25px;
+}
+
+.product-card:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+.product-btn:hover{
+background:#ff6b6b;
+color:white;
+}
+
+.enquiry-modal{
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 10px 35px rgba(0,0,0,0.2);
+}
+
+.modal-header{
+background:#111;
+color:white;
+}
+
+.form-control{
+border-radius:8px;
+padding:10px;
+}
+
+.form-control:focus{
+box-shadow:none;
+border-color:#c59d5f;
+}
+
+.submit-btn{
+background:#111;
+color:white;
+border-radius:30px;
+padding:10px;
+font-weight:600;
+transition:0.3s;
+}
+
+.submit-btn:hover{
+background:#c59d5f;
+color:white;
+}
+
+.reset-btn{
+background:#f1f1f1;
+border-radius:30px;
+padding:10px;
+font-weight:600;
+}
+
+.reset-btn:hover{
+background:#ddd;
+}
+
+.why-section{
+background:#f8f9fa;
+}
+
+.section-title{
+font-weight:700;
+}
+
+.why-card{
+background:white;
+padding:30px 20px;
+border-radius:12px;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+transition:0.4s;
+height:100%;
+}
+
+.why-card:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+.icon{
+font-size:40px;
+margin-bottom:15px;
+}
+
+.why-card h5{
+font-weight:600;
+margin-bottom:10px;
+}
+
+.why-card p{
+font-size:14px;
+color:#666;
+}
+
+.testimonial-section{
+background:#f8f9fa;
+}
+
+.testimonial-title{
+font-weight:700;
+}
+
+.testimonial-card{
+background:white;
+padding:30px 25px;
+border-radius:12px;
+box-shadow:0 8px 25px rgba(0,0,0,0.08);
+transition:0.4s;
+}
+
+.testimonial-card:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 40px rgba(0,0,0,0.15);
+}
+
+.testimonial-img{
+width:80px;
+height:80px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:15px;
+}
+
+.stars{
+color:#ffc107;
+font-size:18px;
+margin-bottom:10px;
+}
+
+.testimonial-card p{
+font-size:14px;
+color:#666;
+}
+
+.footer-section{
+background:#8B5E3C;
+color:#ccc;
+}
+
+.footer-title{
+color:white;
+margin-bottom:15px;
+}
+
+.footer-links{
+list-style:none;
+padding:0;
+}
+
+.footer-section p{
+text-align: justify;
+}
+.footer-links li{
+margin-bottom:10px;
+}
+
+.footer-links i{
+color:#fff;
+margin-right:8px;
+}
+
+.footer-links a{
+text-decoration:none;
+color:#ccc;
+}
+
+.footer-links a:hover{
+color:#c59d5f;
+}
+
+.social-icons a{
+color:white;
+margin-right:12px;
+font-size:18px;
+transition:0.3s;
+}
+
+.social-icons a:hover{
+color:#c59d5f;
+}
+
+.footer-logo-img{
+width:150px;
+margin-bottom:15px;
+}
+
+.footer-logo-img{
+width:160px;
+height:auto;
+padding: 10px;
+border-radius: 10px;
+object-fit:contain;
+margin-bottom:15px;
+background-color: #fff;
+}
+
+
+.category-card{
+position:relative;
+overflow:hidden;
+border-radius:10px;
+}
+
+.category-card img{
+height:250px;
+width:100%;
+object-fit:cover;
+transition:0.5s;
+}
+
+.category-overlay{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:250px;
+background:rgba(0,0,0,0.65);
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+opacity:0;
+transition:0.4s;
+}
+
+.category-card:hover .category-overlay{
+opacity:1;
+}
+
+.category-card:hover img{
+transform:scale(1.08);
+}
+
+.carousel-item img{
+  height: 500px;
+}
+.btn-close{
+  filter: invert(1);
+}
+.navbar-toggler{
+  background-color: white;
+}

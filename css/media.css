@@ -1,0 +1,10 @@
+@media (max-width: 576px) {
+  .navbar form{
+    display: none;
+  }
+
+  .carousel-item  img{
+    height: 300px;
+  }
+ 
+}
